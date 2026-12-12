@@ -1,0 +1,30 @@
+{
+  "original_rows": 639,
+  "rows_after_duplicate_removal": 638,
+  "duplicate_rows_removed": 1,
+  "columns": [
+    "year",
+    "make",
+    "model",
+    "vehicle_class",
+    "engine_size",
+    "cylinders",
+    "transmission",
+    "fuel",
+    "fuel_consumption",
+    "co2_emissions"
+  ],
+  "year_min": 2000,
+  "year_max": 2000,
+  "missing_values_after_cleaning": 0,
+  "unique_makes": 36,
+  "unique_models": 328,
+  "vehicle_classes": 14,
+  "fuel_types": {
+    "X": 454,
+    "Z": 175,
+    "D": 6,
+    "E": 2,
+    "N": 1
+  }
+}

@@ -1,0 +1,6 @@
+Original rows: 639\nRows after duplicate removal: 638\nDuplicates removed: 1\nYear range: 2000-2000\nColumns: year, make, model, vehicle_class, engine_size, cylinders, transmission, fuel, fuel_consumption, co2_emissions\nFuel counts:\nfuel
+X    454
+Z    175
+D      6
+E      2
+N      1\n
